@@ -59,7 +59,8 @@ module "ecs_task_definition" {
 }
 
 module "ecs_task_role" {
-  source = "github.com/skrastrek/terraform-modules-aws-iam//role/ecs-task?ref=v0.0.1"
+  source  = "skrastrek/iam/aws//modules/role/ecs-task"
+  version = "1.0.0"
 
   name = "${var.name}-task"
 
@@ -67,7 +68,8 @@ module "ecs_task_role" {
 }
 
 module "ecs_task_execution_role" {
-  source = "github.com/skrastrek/terraform-modules-aws-iam//role/ecs-task-execution?ref=v0.0.1"
+  source  = "skrastrek/iam/aws//modules/role/cs-task-execution"
+  version = "1.0.0"
 
   name = "${var.name}-task-execution"
 
